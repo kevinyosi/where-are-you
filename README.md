@@ -1,2 +1,2 @@
 # where-are-you
-geo tag location app
+geo tag location app.
